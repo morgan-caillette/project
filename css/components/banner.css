@@ -1,0 +1,37 @@
+.banner {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image:
+    linear-gradient(to right, rgba(15, 25, 41, 0.88) 0%, rgba(15, 25, 41, 0.4) 70%),
+    url('orleans.jpg');
+  background-size: cover;
+  background-position: center;
+  padding-top: 80px;
+  border-bottom: 1px solid rgba(200, 169, 90, 0.2);
+}
+
+.banner-content {
+  max-width: 680px;
+}
+
+.banner-eyebrow {
+  font-family: 'Crimson Pro', serif;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--or);
+  margin-bottom: 26px;
+}
+
+.banner h1 {
+  color: var(--blanc);
+  margin-bottom: 22px;
+}
+
+.banner-sub {
+  color: rgba(242, 237, 228, 0.72);
+  font-size: 1.15rem;
+  margin-bottom: 40px;
+  max-width: 420px;
+}
